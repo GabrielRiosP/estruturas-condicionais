@@ -9,17 +9,15 @@ public class Main {
         int num1 = input.nextInt();
         int num2 = input.nextInt();
 
-
         if (num1 > num2) {
             System.out.println("O maior número é: " + num1);
 
-        } else if ( num1 < num2){
+        } else if (num1 < num2) {
             System.out.println("O maior número é: " + num2);
 
         } else {
             System.out.println("Os números são iguais!");
         }
-
 
         input.close();
     }
